@@ -1,7 +1,3 @@
-#
-
-
-
 
 # Sum Of Digits
 
@@ -13,4 +9,7 @@ while n > 0:
     sum = sum + digit
     n = n // 10
 
-print("Sum of digits:", sum)    
+print("Sum of digits:", sum)   
+
+ # 12 = 1 + 2 = 3 (Sum of all digits in 
+ #                 entered number)
