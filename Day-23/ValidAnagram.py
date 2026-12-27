@@ -1,3 +1,5 @@
+#Using sorting to check if two strings are anagrams. If the sorted version of both strings is the same, then they are anagrams of each other.
+
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 

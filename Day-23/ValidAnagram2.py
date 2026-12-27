@@ -1,3 +1,6 @@
+#Using two hashmaps to count the frequency of characters in both strings and then compare the two hashmaps.
+
+
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
